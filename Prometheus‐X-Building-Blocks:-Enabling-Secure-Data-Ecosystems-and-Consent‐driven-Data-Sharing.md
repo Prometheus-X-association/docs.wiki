@@ -179,6 +179,21 @@ The Standard Descriptions repository is housed within a public GitHub / GitLab r
 ### Data Ecosystem Manager
 The Data Ecosystem Manager is an API that allows for the generation, request, and modification of data ecosystem self-descriptions. It provides a REST API interface, enabling participants to programmatically interact with the manager for self-description management tasks. The Data Ecosystem Manager empowers participants to dynamically create, update, and retrieve self-descriptions, ensuring the agility and adaptability of the data ecosystem.
 
+           Image 
+### Data Ecosystem Admin Interface
+The Data Ecosystem Admin Interface is a user interface (UI) built on top of the REST API of the Data Ecosystem Manager. Utilizing web technologies, it offers a user-friendly interface for data ecosystem administrators to manage their respective ecosystems. The Admin Interface provides functionalities for creating, editing, and viewing self-descriptions, ensuring seamless administration of the data ecosystem.
+
+### Data Ecosystem Catalog API
+The Data Ecosystem Catalog API is a REST API that enables communication, discovery, and browsing of resources within the catalog. Participants can use the API to search, access, and interact with resources available in the catalog, leveraging standard HTTP methods and response formats. The Catalog API # provides endpoints for querying and retrieving metadata about data offerings, services, and other relevant resources.
+
+# ### Protocol
+Following the IDSA Catalog Protocol guidelines, the Catalog API supports the CatalogRequestMessage which is sent by the consumer to the catalog service. The CatalogRequestMessage may include a filter property for implementing implementation-specific query or filter expressions supported by the catalog service. The service must respond to the CatalogRequestMessage with a Catalog, which contains all the offered assets that the requester should see. The response includes a Catalog schema to the defined message format.
+
+In addition, the catalog API also supports the CatalogError message, which is used when an error occurs after a CatalogRequestMessage and the provider is unable to provide the catalog to the requester. The CatalogError message enables appropriate handling of errors and responses in case of failures and exceptions.
+
+
+
+
 
 
 
