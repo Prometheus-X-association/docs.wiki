@@ -218,6 +218,9 @@ The Data Ecosystem Catalog Interface is a user interface (UI) built on top of th
 
 ### Data Ecosystem Matcher
 The Data Ecosystem Matcher is a component that runs a matching logic and provides matching capabilities between data ecosystems and relevant data offerings or service offerings. It exposes its functionality through a REST API, allowing participants to access the matching service programmatically. The Matcher employs advanced algorithms and criteria to analyze the characteristics and requirements of data ecosystems, providing suitable matches with relevant offerings.
+
+Catalog Protocol
+![](	https://s4.aconvert.com/convert/p3r68-cdx67/alv5z-u67tm.jpg)
                                            
 ## Contract
 This section focuses on the components and functionalities related to contract management within a data ecosystem. In this environment, participants sign an accession agreement that serves as a proof of participation to an ecosystem and serves as a contract for data exchange between two participants within the same data ecosystem. The goal is to establish a standardized and efficient approach to contract management without the need for bilateral contracts.
@@ -242,13 +245,20 @@ The Standard Clauses database serves as a centralized repository of standard cla
 
 ### Contract Protocol
 The Contract Protocol outlines the procedures and interactions involved in managing contracts within the data ecosystem. In this context, participants sign an accession agreement that acts as the authorized contract for data exchange between ecosystem participants. The protocol ensures a standardized approach to contract management, facilitating secure data sharing.
+      ![](https://s4.aconvert.com/convert/p3r68-cdx67/alrq2-cag1x.jpg)
 
+            
 ## Consent
 This section outlines the functionalities and processes related to managing consent within the data ecosystem. Consent plays a crucial role in ensuring that end-users have control over the sharing and usage of their data. The protocols and components within this section facilitate the collection, verification, storage and revocation of consents in a secure and compliant manner.
 
 ### Consent Manager
 The Consent Manager component enables end-users to give their consent to share their data amongst ecosystem participants. It provides a user-friendly interface or API that allows individuals to provide explicit consent for data exchanges. The consent manager also ensures the privacy and security of consent-related information including encryption and storage measures. This component should be able to communicate with the catalog and contract components to run verifications on available datasets to share and services to use to have the ability to present consent information to the end-user. Consents should be generated and stored under the Kantara Consent Receipt format, which is an open standard designed to provide individuals with a record of their consent and the necessary information to manage their consent manually. The use of the Kantara Consent Receipt standard offers several benefits for different stakeholders involved in a data space such as being compatible with the GDPR, designed to improve digital privacy for both consumers and businesses and is designed to be interoperable allowing different systems to exchange and understand consent-related information under a common format.
 
+
+Kantara Consent Receipt JSON-LD example
+![](	https://s4.aconvert.com/convert/p3r68-cdx67/ax7q4-p17se.jpg)
+
+![](https://s4.aconvert.com/convert/p3r68-cdx67/akf3z-9xwjx.jpg)
 ### Consent Verification
 To enhance integrity and authenticity of the consent, its verification is a crucial functionality of the data space. The verification component ensures that the consent provided by participants is valid and up-to-date. It validates the authenticity and integrity of the consent data, allowing ecosystem participants to rely on the verified consent for data exchanges.
 
