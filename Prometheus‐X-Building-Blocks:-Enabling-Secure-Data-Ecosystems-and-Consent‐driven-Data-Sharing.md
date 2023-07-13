@@ -247,7 +247,7 @@ The Standard Clauses database serves as a centralized repository of standard cla
 ### Contract Protocol
 The Contract Protocol outlines the procedures and interactions involved in managing contracts within the data ecosystem. In this context, participants sign an accession agreement that acts as the authorized contract for data exchange between ecosystem participants. The protocol ensures a standardized approach to contract management, facilitating secure data sharing.
 
-      ![](https://s4.aconvert.com/convert/p3r68-cdx67/alrq2-cag1x.jpg)
+![](	https://s4.aconvert.com/convert/p3r68-cdx67/alrq2-cag1x.jpg)
 
             
 ## Consent
