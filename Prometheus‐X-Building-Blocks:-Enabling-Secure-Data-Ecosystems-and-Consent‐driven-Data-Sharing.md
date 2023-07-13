@@ -132,6 +132,44 @@ The user interface (UI) of the system should be intuitive, well-designed, and us
 ### Accessibility
 The system should be accessible to a diverse range of users, including those with disabilities. It should comply with accessibility standards and guidelines, ensuring equal access and usability for all individuals.
 
+### Cross-Platform Compatibility
+The system should be compatible with various platforms and devices, including desktop computers, mobile devices, and tablets. It should be responsive and capable of delivering a consistent user experience across different platforms and screen sizes.
+
+### Interoperability
+The system should support interoperability with external systems and technologies. It should adhere to industry standards and protocols, allowing for seamless integration and data exchange with other systems or data ecosystems.
+
+## Regulatory & compliance requirements
+
+### Data Protection Regulations
+The system should comply with relevant data protection regulations, such as the General Data Protection Regulation (GDPR) or other applicable privacy laws. It should ensure the secure handling, storage, and processing of personal data, and provide mechanisms to obtain and manage user consents appropriately.
+
+### Security
+The system should implement robust security measures to protect data and ensure the confidentiality, integrity, and availability of information. This includes encryption, access controls, authentication mechanisms, and regular security audits to identify and mitigate potential vulnerabilities.
+
+### Compliance Reporting
+The system should provide capabilities to generate compliance reports and logs. This functionality assists in demonstrating regulatory compliance and supporting auditing processes.
+
+### Data Governance
+The system should support effective data governance practices. It should include mechanisms for defining and enforcing data governance policies, access controls, and data lifecycle management, ensuring compliance with regulatory requirements and internal policies.
+
+### Auditability
+The system should maintain comprehensive audit trails of data transactions, consent management activities, and system events. These audit logs help in tracing data flows, detecting unauthorized access, and supporting regulatory compliance audits.
+
+# Technical Specifications
+
+## Catalog
+The catalog is responsible for storing information about data ecosystems, datasets and service offerings, allowing users to discover, access and utilize resources. To ensure interoperability and compliance with the IDS specification, the catalog must adhere to the Catalog Protocol described in the IDSA documentation.
+
+In line with the protocol, resources within the catalog are described using the W3C DCAT v3 (Data Catalog Vocabulary) standard and serialized into JSON-LD format. This choice of standards ensures compatibility and consistency across different systems and allows for easy integration with other IDS components and systems. By utilizing DCAT v3 and JSON-LD, the catalog enables comprehensive and machine-readable descriptions of data ecosystems, data offerings and service offerings facilitating effective resource discovery and access.
+
+### Data Ecosystem Self Description
+The Data Ecosystem Self Description is described using the W3C DCAT v3 (Data Catalog Vocabulary) standard. It can be serialized into JSON-LD format, allowing for easy interchange and integration with other systems. It aligns with the Gaia-X participant ontology and Gaia-X description of resources which also use JSON-LD format. The serialization from W3C DCAT v3 to JSON-LD compact form should be done as specified in the JSON-LD 1.1 Processing Algorithms and API.
+
+### Role & Obligations Repository: the Rolebook
+The Rolebook takes the form of a public GitHub / GitLab repository, maintained by Prometheus-X, serving as a centralized hub for standardized interfaces on roles and obligations for a data ecosystem. This repository acts as a comprehensive resource accessible to data ecosystem orchestrators, providing them with a basis for defining and assigning roles and responsibilities to the participants of their ecosystems.
+With the Role Repository as a public resource, data ecosystem orchestrators benefit from a shared knowledge base and best practices. They can easily explore existing role interfaces, customize and adapt them to their specific ecosystem requirements and contribute back to the registry with their own insights and enhancements. This collaborative approach promotes consistency, interoperability and efficiency across the data ecosystems.
+
+
 
 
 
