@@ -186,7 +186,7 @@ The Data Ecosystem Admin Interface is a user interface (UI) built on top of the 
 ### Data Ecosystem Catalog API
 The Data Ecosystem Catalog API is a REST API that enables communication, discovery, and browsing of resources within the catalog. Participants can use the API to search, access, and interact with resources available in the catalog, leveraging standard HTTP methods and response formats. The Catalog API # provides endpoints for querying and retrieving metadata about data offerings, services, and other relevant resources.
 
-### ###  Protocol
+### ##  Protocol
 Following the IDSA Catalog Protocol guidelines, the Catalog API supports the CatalogRequestMessage which is sent by the consumer to the catalog service. The CatalogRequestMessage may include a filter property for implementing implementation-specific query or filter expressions supported by the catalog service. The service must respond to the CatalogRequestMessage with a Catalog, which contains all the offered assets that the requester should see. The response includes a Catalog schema to the defined message format.
 
 In addition, the catalog API also supports the CatalogError message, which is used when an error occurs after a CatalogRequestMessage and the provider is unable to provide the catalog to the requester. The CatalogError message enables appropriate handling of errors and responses in case of failures and exceptions.
