@@ -275,8 +275,12 @@ In addition to the consent-related functionalities, the Consent Logging componen
 ### ### Consent & Data Exchange Process
 The Consent Protocol outlines the processes and interactions involved in managing consent. It provides a framework for capturing, verifying and facilitating data exchanges based on explicit user consent. It ensures that data exchanges within the data ecosystem provide end-users with transparency, accountability, and control over their data.
 
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a8zr1-yl5t9.jpg)
+
 ### ### Consent Revocation & Data Usage
 The Consent Revocation process ensures that individuals have the ability to revoke their previously given consent for data usage within the data ecosystem. It demonstrates the importance of providing individuals with the ability to control and manage their consents within the data ecosystem.
+
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a5bt5-32s8o.jpg)
 
 ## References
 Gaia-X participant ontology: https://gaia-x.gitlab.io/gaia-x-community/gaia-x-self-descriptions/participant/participant.html#
