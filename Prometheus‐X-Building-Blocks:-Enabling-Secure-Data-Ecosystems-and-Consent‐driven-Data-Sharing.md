@@ -30,4 +30,6 @@ The scope of the project outlines the boundaries and extent of the work involved
 ### Catalog
 The scope covers the development of catalog functionality within the data space. The catalog will provide features for the management of data ecosystems, datasets & services. These include resource registration, formats and standards to follow for resources, resource discovery and ways to communicate with the catalog components.
 
+### Contract
+
 
