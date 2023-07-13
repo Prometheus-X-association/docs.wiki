@@ -213,6 +213,59 @@ This component serves as a centralized repository for contracts within the data 
 ### Data Ecosystem Contract Generator
 The Contract Generator is responsible for augmenting the accession agreement contracts for data exchange between participants. Using the ODRL format, this component enhances the accession agreement, ensuring that it contains all the necessary clauses and terms required for a specific data exchange. It automates the contract generation process, reducing manual effort and potential errors.
 
+### Accession Agreement Contract Signature
+For participants to take part in a data ecosystem, they need to sign the accession agreement. In order to achieve this, a combination of Decentralized Identifiers (DIDs), Verifiable Credentials (VCs) and the eIDAS 2.0 framework is used. This approach ensures secure authenticated signatures for the contract, enhancing trust and data exchange integrity within the ecosystem.
+
+### Eclipse Data Connector
+The Eclipse Data Connector (EDC) is a component aligned with the International Data Spaces Association (IDSA) and GAIA-X’s specifications. It prioritizes data sovereignty and secure data exchange while ensuring compatibility with emerging standards and frameworks for data sharing and interoperability. Leveraging the use of DIDs and VCs, which are fundamental components of the IDS architecture, the EDC authenticates and authorizes data transfers within the ecosystem. Additionally, the EDC can act as a Policy Enforcement Point (PEP) by evaluating access requests against policies, formulating eXtensible Access Control Markup Language (XACML) requests for validation by the Policy Decision Point (PDP).
+
+### Data Ecosystem Policy Enforcement and Decision Points
+These components are responsible for enforcing and making decisions regarding policies during a data exchange within the ecosystem. Policies are described by service and data providers when registering their resources to the catalog. These policies are described using the XACML format which can then be processed by the EDC when formulating XACML requests for validation by the Policy Decision Point to ensure compliance with established policies and rules.
+
+### Data Ecosystem Standard Clauses
+The Standard Clauses database serves as a centralized repository of standard clauses accessible to the data ecosystem. These causes establish common terms, obligations, and conditions that can be incorporated into contracts as needed. It promotes consistency and simplifies the contract creation process.
+
+### Contract Protocol
+The Contract Protocol outlines the procedures and interactions involved in managing contracts within the data ecosystem. In this context, participants sign an accession agreement that acts as the authorized contract for data exchange between ecosystem participants. The protocol ensures a standardized approach to contract management, facilitating secure data sharing.
+
+## Consent
+This section outlines the functionalities and processes related to managing consent within the data ecosystem. Consent plays a crucial role in ensuring that end-users have control over the sharing and usage of their data. The protocols and components within this section facilitate the collection, verification, storage and revocation of consents in a secure and compliant manner.
+
+### Consent Manager
+The Consent Manager component enables end-users to give their consent to share their data amongst ecosystem participants. It provides a user-friendly interface or API that allows individuals to provide explicit consent for data exchanges. The consent manager also ensures the privacy and security of consent-related information including encryption and storage measures. This component should be able to communicate with the catalog and contract components to run verifications on available datasets to share and services to use to have the ability to present consent information to the end-user. Consents should be generated and stored under the Kantara Consent Receipt format, which is an open standard designed to provide individuals with a record of their consent and the necessary information to manage their consent manually. The use of the Kantara Consent Receipt standard offers several benefits for different stakeholders involved in a data space such as being compatible with the GDPR, designed to improve digital privacy for both consumers and businesses and is designed to be interoperable allowing different systems to exchange and understand consent-related information under a common format.
+
+### Consent Verification
+To enhance integrity and authenticity of the consent, its verification is a crucial functionality of the data space. The verification component ensures that the consent provided by participants is valid and up-to-date. It validates the authenticity and integrity of the consent data, allowing ecosystem participants to rely on the verified consent for data exchanges.
+
+### Consent Revocation Service
+To comply with GDPR, end-users need to have the right to revoke their consent at any time. The consent revocation service enables individuals to revoke their previously given consent. It ensures that the revocation is recorded and propagated throughout the ecosystem, ensuring that data exchanges cease based on the revoked consent.
+
+### Consent Logging
+In addition to the consent-related functionalities, the Consent Logging component records and maintains a log of all consent-related activities within the data ecosystem. This log serves as an audit trail, capturing consent-related events, including consent granting, revocation, and verification activities. It provides transparency and accountability, ensuring compliance with data protection regulations.
+
+### Consent Protocol
+### ### Consent & Data Exchange Process
+The Consent Protocol outlines the processes and interactions involved in managing consent. It provides a framework for capturing, verifying and facilitating data exchanges based on explicit user consent. It ensures that data exchanges within the data ecosystem provide end-users with transparency, accountability, and control over their data.
+
+### ### Consent Revocation & Data Usage
+The Consent Revocation process ensures that individuals have the ability to revoke their previously given consent for data usage within the data ecosystem. It demonstrates the importance of providing individuals with the ability to control and manage their consents within the data ecosystem.
+
+## References
+Gaia-X participant ontology: https://gaia-x.gitlab.io/gaia-x-community/gaia-x-self-descriptions/participant/participant.html#
+GXFS Catalog Features: https://www.gxfs.eu/core-catalogue-features/ 
+GXFS Federated Services: https://www.gxfs.eu/specifications/ 
+IDSA Catalog Protocol: https://docs.internationaldataspaces.org/dataspace-protocol/catalog/catalog.protocol
+JSON-LD Processing Algorithms and API: https://www.w3.org/TR/json-ld11-api/#compaction-algorithms
+Kantara Consent Receipt Specification: https://kantarainitiative.org/file-downloads/consent-receipt-specification-v1-1-0/
+IDSA Catalog Message types examples: https://github.com/International-Data-Spaces-Association/ids-specification/tree/main/catalog/message
+Sitra Rulebook: https://www.sitra.fi/en/publications/rulebook-for-a-fair-data-economy/#download-the-rulebook
+
+
+
+
+
+
+
 
 
 
