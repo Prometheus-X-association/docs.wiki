@@ -178,7 +178,9 @@ The Standard Descriptions repository is housed within a public GitHub / GitLab r
 
 ### Data Ecosystem Manager
 The Data Ecosystem Manager is an API that allows for the generation, request, and modification of data ecosystem self-descriptions. It provides a REST API interface, enabling participants to programmatically interact with the manager for self-description management tasks. The Data Ecosystem Manager empowers participants to dynamically create, update, and retrieve self-descriptions, ensuring the agility and adaptability of the data ecosystem.
-![fig.1 - Registration and update of a data ecosystem self description]![](https://s4.aconvert.com/convert/p3r68-cdx67/amkyk-5g4gb.jpg)
+
+(https://s4.aconvert.com/convert/p3r68-cdx67/amkyk-5g4gb.jpg)
+![fig.1 - Registration and update of a data ecosystem self description]
        
 ### Data Ecosystem Admin Interface
 The Data Ecosystem Admin Interface is a user interface (UI) built on top of the REST API of the Data Ecosystem Manager. Utilizing web technologies, it offers a user-friendly interface for data ecosystem administrators to manage their respective ecosystems. The Admin Interface provides functionalities for creating, editing, and viewing self-descriptions, ensuring seamless administration of the data ecosystem.
