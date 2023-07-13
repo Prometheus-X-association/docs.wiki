@@ -190,6 +190,30 @@ The Data Ecosystem Catalog API is a REST API that enables communication, discove
 Following the IDSA Catalog Protocol guidelines, the Catalog API supports the CatalogRequestMessage which is sent by the consumer to the catalog service. The CatalogRequestMessage may include a filter property for implementing implementation-specific query or filter expressions supported by the catalog service. The service must respond to the CatalogRequestMessage with a Catalog, which contains all the offered assets that the requester should see. The response includes a Catalog schema to the defined message format.
 
 In addition, the catalog API also supports the CatalogError message, which is used when an error occurs after a CatalogRequestMessage and the provider is unable to provide the catalog to the requester. The CatalogError message enables appropriate handling of errors and responses in case of failures and exceptions.
+         Image 
+The Data Ecosystem Catalog API adheres to the DCAT vocabulary mapping which describes how the Internation Data Spaces (IDS) Information Models maps to DCAT resources. It defines the structure and attributes of the Asset Entry, Distributions, and DataService within the catalog. The API ensures compatibility and interoperability between IDS and DCAT resources, enabling effective integration and data exchange.
+To ensure technical considerations, the Data Ecosystem Catalog API supports queries and filter expressions as an implementation-specific feature. It is expected that query capabilities will be implemented by the consumer against the results of a CatalogRequestMessage, allowing client-side querying and periodic crawling of provider catalog services.
+
+### ### Security
+Security is an important consideration for catalog services, and while not mandatory, it is expected that catalog services implement access control mechanisms. Catalog services may require consumers to include a security token along with the CatalogRequestMessage, and the specifics of token inclusion and verification can be found in the relevant catalog binding specification.
+
+### Data Ecosystem Catalog Interface
+The Data Ecosystem Catalog Interface is a user interface (UI) built on top of the Catalog API. It serves as the front-end component that presents the resources available in the catalog to users, facilitating resource discovery and exploration. The Catalog Interface utilizes web technologies to deliver an intuitive and user-friendly interface for browsing and interacting with catalog resources.
+
+### Data Ecosystem Matcher
+The Data Ecosystem Matcher is a component that runs a matching logic and provides matching capabilities between data ecosystems and relevant data offerings or service offerings. It exposes its functionality through a REST API, allowing participants to access the matching service programmatically. The Matcher employs advanced algorithms and criteria to analyze the characteristics and requirements of data ecosystems, providing suitable matches with relevant offerings.
+                Image
+## Contract
+This section focuses on the components and functionalities related to contract management within a data ecosystem. In this environment, participants sign an accession agreement that serves as a proof of participation to an ecosystem and serves as a contract for data exchange between two participants within the same data ecosystem. The goal is to establish a standardized and efficient approach to contract management without the need for bilateral contracts.
+
+### Data Ecosystem Contract Registry
+This component serves as a centralized repository for contracts within the data ecosystem. Contracts, which are stored using the Open Digital Rights Language (ODRL) format, can be accessed and managed through this registry. It provides a comprehensive view of all contracts, enabling participants to reference and retrieve contract information as needed.
+
+### Data Ecosystem Contract Generator
+The Contract Generator is responsible for augmenting the accession agreement contracts for data exchange between participants. Using the ODRL format, this component enhances the accession agreement, ensuring that it contains all the necessary clauses and terms required for a specific data exchange. It automates the contract generation process, reducing manual effort and potential errors.
+
+
+
 
 
 
