@@ -220,6 +220,7 @@ The Data Ecosystem Catalog Interface is a user interface (UI) built on top of th
 The Data Ecosystem Matcher is a component that runs a matching logic and provides matching capabilities between data ecosystems and relevant data offerings or service offerings. It exposes its functionality through a REST API, allowing participants to access the matching service programmatically. The Matcher employs advanced algorithms and criteria to analyze the characteristics and requirements of data ecosystems, providing suitable matches with relevant offerings.
 
 Catalog Protocol
+
 ![](	https://s4.aconvert.com/convert/p3r68-cdx67/alv5z-u67tm.jpg)
                                            
 ## Contract
@@ -245,6 +246,7 @@ The Standard Clauses database serves as a centralized repository of standard cla
 
 ### Contract Protocol
 The Contract Protocol outlines the procedures and interactions involved in managing contracts within the data ecosystem. In this context, participants sign an accession agreement that acts as the authorized contract for data exchange between ecosystem participants. The protocol ensures a standardized approach to contract management, facilitating secure data sharing.
+
       ![](https://s4.aconvert.com/convert/p3r68-cdx67/alrq2-cag1x.jpg)
 
             
@@ -256,6 +258,7 @@ The Consent Manager component enables end-users to give their consent to share t
 
 
 Kantara Consent Receipt JSON-LD example
+
 ![](	https://s4.aconvert.com/convert/p3r68-cdx67/ax7q4-p17se.jpg)
 
 ![](https://s4.aconvert.com/convert/p3r68-cdx67/akf3z-9xwjx.jpg)
