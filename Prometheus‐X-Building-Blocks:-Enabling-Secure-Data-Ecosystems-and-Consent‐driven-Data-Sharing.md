@@ -221,7 +221,7 @@ The Data Ecosystem Matcher is a component that runs a matching logic and provide
 
 Catalog Protocol
 
-![](	https://s4.aconvert.com/convert/p3r68-cdx67/alv5z-u67tm.jpg)
+![](https://s4.aconvert.com/convert/p3r68-cdx67/auf4i-jqasf.jpg)
                                            
 ## Contract
 This section focuses on the components and functionalities related to contract management within a data ecosystem. In this environment, participants sign an accession agreement that serves as a proof of participation to an ecosystem and serves as a contract for data exchange between two participants within the same data ecosystem. The goal is to establish a standardized and efficient approach to contract management without the need for bilateral contracts.
