@@ -193,7 +193,19 @@ The Data Ecosystem Catalog API is a REST API that enables communication, discove
 Following the IDSA Catalog Protocol guidelines, the Catalog API supports the CatalogRequestMessage which is sent by the consumer to the catalog service. The CatalogRequestMessage may include a filter property for implementing implementation-specific query or filter expressions supported by the catalog service. The service must respond to the CatalogRequestMessage with a Catalog, which contains all the offered assets that the requester should see. The response includes a Catalog schema to the defined message format.
 
 In addition, the catalog API also supports the CatalogError message, which is used when an error occurs after a CatalogRequestMessage and the provider is unable to provide the catalog to the requester. The CatalogError message enables appropriate handling of errors and responses in case of failures and exceptions.
-                     ![](https://s4.aconvert.com/convert/p3r68-cdx67/ac3uu-mb3mw.jpg)                 
+                     ![](https://s4.aconvert.com/convert/p3r68-cdx67/ac3uu-mb3mw.jpg)  
+
+fig.2 - Interaction between Participant & the Catalog API   
+
+Catalog Request Message example:
+
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a3849-dnnhp.jpg)   
+
+Catalog Response example:
+
+![](https://s4.aconvert.com/convert/p3r68-cdx67/a4eri-4qpqq.jpg)  
+
+![](	https://s4.aconvert.com/convert/p3r68-cdx67/ai3rn-m21at.jpg)       
                                 
 The Data Ecosystem Catalog API adheres to the DCAT vocabulary mapping which describes how the Internation Data Spaces (IDS) Information Models maps to DCAT resources. It defines the structure and attributes of the Asset Entry, Distributions, and DataService within the catalog. The API ensures compatibility and interoperability between IDS and DCAT resources, enabling effective integration and data exchange.
 To ensure technical considerations, the Data Ecosystem Catalog API supports queries and filter expressions as an implementation-specific feature. It is expected that query capabilities will be implemented by the consumer against the results of a CatalogRequestMessage, allowing client-side querying and periodic crawling of provider catalog services.
