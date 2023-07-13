@@ -23,3 +23,11 @@ Prometheus-X emphasizes the importance of data sharing contractualization to ens
 ## Incorporating End-User Consents for Data Exchanges
 Respecting individual privacy and consent is a core principle of Prometheus-X. This document guides the implementation of consent management functionalities within the personal data space. It defines the necessary components, consent verification processes, and revocation services to ensure that data exchanges occur with explicit end-user consent.
 
+# Scope
+## Scope of the project
+The scope of the project outlines the boundaries and extent of the work involved in creating the data space. It encompasses the specific areas and functionalities that will be addressed in the creation of a Data Ecosystem.
+
+### Catalog
+The scope covers the development of catalog functionality within the data space. The catalog will provide features for the management of data ecosystems, datasets & services. These include resource registration, formats and standards to follow for resources, resource discovery and ways to communicate with the catalog components.
+
+
