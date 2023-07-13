@@ -169,6 +169,21 @@ The Data Ecosystem Self Description is described using the W3C DCAT v3 (Data Cat
 The Rolebook takes the form of a public GitHub / GitLab repository, maintained by Prometheus-X, serving as a centralized hub for standardized interfaces on roles and obligations for a data ecosystem. This repository acts as a comprehensive resource accessible to data ecosystem orchestrators, providing them with a basis for defining and assigning roles and responsibilities to the participants of their ecosystems.
 With the Role Repository as a public resource, data ecosystem orchestrators benefit from a shared knowledge base and best practices. They can easily explore existing role interfaces, customize and adapt them to their specific ecosystem requirements and contribute back to the registry with their own insights and enhancements. This collaborative approach promotes consistency, interoperability and efficiency across the data ecosystems.
 
+### Role Registry
+The Role Registry is a database issued by the Catalog Service. It implements the interfaces and models described in the Roles & Obligations Prometheus-X Repository and makes the standard roles and obligations available to the Catalog users. The interaction with the Role Registry is handled through an HTTP REST API. A GET request on /roles for example would trigger the Role Registry to fetch the standard roles in the database and respond with the roles in a JSON-LD format.
+
+### Data Ecosystem Standard Descriptions
+The Standard Descriptions component serves as a repository for predefined descriptions of business models, purposes, and datasets within the data ecosystem. These descriptions are represented using JSON-LD, ensuring consistency and interoperability across the ecosystem. 
+The Standard Descriptions repository is housed within a public GitHub / GitLab repository maintained by Prometheus-X, serving as a central hub for pre-set interfaces and descriptions. By maintaining the repository, Prometheus-X ensures that participants have a reliable and up-to-date source of information. The repository serves as a reference point for establishing best practices, ensuring consistency, and promoting interoperability across data ecosystems.
+
+### Data Ecosystem Manager
+The Data Ecosystem Manager is an API that allows for the generation, request, and modification of data ecosystem self-descriptions. It provides a REST API interface, enabling participants to programmatically interact with the manager for self-description management tasks. The Data Ecosystem Manager empowers participants to dynamically create, update, and retrieve self-descriptions, ensuring the agility and adaptability of the data ecosystem.
+
+
+
+
+
+
 
 
 
