@@ -243,7 +243,7 @@ While `docker-compose` and Helm serve different purposes, they can be complement
 
 ## 5. Deliverables:
 
-![architecture diagram](./architecture.svg)
+![architecture diagram](./Monitoring--architecture.svg)
 
 **5.1. Core Deliverables**
 
