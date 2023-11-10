@@ -125,6 +125,7 @@ The DID format proposed to allow authentication within the catalogs and Promethe
 Sign-in with DID is proposed to benefit from interoperability with DID ecosystems + EVM address authentication to enable SBT-credentials gate services.
 
 ![The-authentication-process-of-a-DID-holder-The-verifier-retrieves-the-DID-document-and](https://github.com/Prometheus-X-association/docs/assets/31089467/a3e00254-c03f-4353-a4d7-f30cfbbc2d2c)
+
 Source: https://www.researchgate.net/figure/The-authentication-process-of-a-DID-holder-The-verifier-retrieves-the-DID-document-and_fig1_343201004
 
 ### DID Method = did:ethr
