@@ -16,10 +16,12 @@ The implementation of digital identities within the Prometheus-X catalogs aims t
 * Favor autonomous management by the catalog_owner entity of its legal person users catalog_user(s). In particular, Prometheus-X, as an association, does not wish to deploy registers or common services other than directory of accredited catalog.
 * Be delivered and operational in a short time to allow proper compliance with the overall roadmap of Prometheus-X, while being self-hosted, that is to say, without endpoints put online by Prometheus-X.
 
+![Diapositive8-md](https://github.com/Prometheus-X-association/docs/assets/31089467/b0116d80-06c5-419e-9ce4-290d75b06daa)
+
 ## Functional overview
 Here's an example of a catalog interface:
 
-*Illustration to come*
+![Diapositive9-md](https://github.com/Prometheus-X-association/docs/assets/31089467/1e555165-5970-4b67-9202-4644f5a2c367)
 
 ### Administration of Digital Identities of Catalog Users
 
@@ -31,7 +33,7 @@ The digital identity of a catalog user is defined by:
 - A "verified_identity" credential attesting to the catalog user's identity within Prometheus-X;
 - Authorization credentials: for example, "ecosystem_owner" or "ecosystem_data_user". These credentials allow access to particular services.
 
-*Illustration to come*
+![Diapositive12-md](https://github.com/Prometheus-X-association/docs/assets/31089467/2f3e04bf-989e-440c-94a8-1e2a96809c27)
 
 #### Prior Verification of a catalog user's Identity
 
@@ -47,6 +49,8 @@ The verification procedure can guarantee:
 * The authorization of the “catalog_user_agent_admin” to proceed with this procedure on behalf of its entity.
 
 This procedure can be automated using third-party services that will be validated by the Prometheus-X association (for example: API for verifying a company's status; online service for verifying a person’s identity, etc.).
+
+![Diapositive10-md](https://github.com/Prometheus-X-association/docs/assets/31089467/7902c871-d698-4eca-924d-fc96be8bd92d)
 
 #### Directory of Descriptions
 
@@ -71,7 +75,7 @@ The labeling credential may contain the following public information:
 
 This allows access to the public directory of labeled catalogs.
 
-*Illustration to come*
+![Diapositive13-md](https://github.com/Prometheus-X-association/docs/assets/31089467/fa58bc45-9951-40ac-b796-bf7e531ca830)
 
 ## Implementation and Architecture 
 
