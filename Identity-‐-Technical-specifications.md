@@ -94,21 +94,24 @@ On a blockchain like Polygon, an estimate of the operating costs of a catalog co
 IPFS is proposed to ensure the decentralized and secure storage of the self-description(s); The cost estimate for storing 20,000 self-descriptions is less than 250€/year.
 
 ## Directory of accredited catalogs
-*Illustration to come*
+
+![4](https://github.com/Prometheus-X-association/docs/assets/31089467/b3d0c299-9d2a-4cef-96d4-cdbd3d6cedbd)
 
 Prometheus X deploys a smart contract, catalog_directory, which allows it to issue catalog_label credentials in SBT format to catalog_owner(s). This smart contract has a method that allows listing all the issued credentials and their status. This smart contract can be used via any compatible open-source tool.
 
 As part of the Prometheus-X project, 3videnZ provides Prometheus-X with a business interface that makes the issuance, sending, and claim by catalog_owner of the credentials accessible without technical skills.
 
 ## Administration of a catalog
-*Illustration to come*
+
+![5](https://github.com/Prometheus-X-association/docs/assets/31089467/b7040a7e-e868-4408-8e1f-a01e82da38a4)
 
 Catalog_owner deploys a catalog_administration smart contract enabling them to issue verified_identity, ecosystem_owner, and ecosystem_data_user credentials to catalog_users. This smart contract features a method to list all issued credentials and their status. This smart contract can be used via any compatible open-source tool.
 
 Within the framework of the Prometheus-X project, 3videnZ provides Visions, the catalog_owner, with a business interface enabling the issuance, sending, and claiming of credentials by users without technical expertise.
 
 ## Enterprise wallet
-*Illustration to come*
+
+![6](https://github.com/Prometheus-X-association/docs/assets/31089467/08ef5f4b-794c-42be-a442-5f4fae1f8a6f)
 
 The enterprise wallet can be any Ethereum wallet compatible with WalletConnect.
 
