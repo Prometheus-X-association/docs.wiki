@@ -64,7 +64,7 @@ Thus, we can have as an example, a university which wishes to recover the data o
 
 This is the first objective of the Interoperability module to be developed by MindMatcher.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%231.png)
+![](Skills-Interoperability-Specs%20v1.3-Image1.png)
 
 The second purpose of the software makes it possible to retrieve training data potentially augmented with skills and skill blocks. The idea here is that training organizations have the opportunity to be part of the ARIANE Dataspace ecosystem in order to make all of their training data accessible in the same format (Notion of Pivotal Ontology defined below) and with skills values ​​derived from an authority framework to enable the most widespread use possible.
 
