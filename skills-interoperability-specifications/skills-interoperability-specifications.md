@@ -70,13 +70,13 @@ For example, a company whose employee profile is defined with the skills of the 
 
 This is the second objective of the Interoperability module to be developed by MindMatcher.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%232.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image2.png)
 
 ### 2.1.2​ Software modules
 
 The software " **Interoperability of skills frameworks**" is available in different modules as shown schematically here. The modules are described in the following paragraphs.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%233.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image3.png)
 
 Internal applications are accessible only to duly authorized administrators.
 
@@ -92,17 +92,17 @@ During the Oriane & Smart Skills project we worked on translations of EdTech dat
 
 The SOO v1.0 ontology is the result of an experiment in a real situation aimed at integrating and aggregating data from around ten EdTech companies focused on professional guidance through skills. The academic ontologies available in this field quickly proved to have an inadequate level of complexity and constraints given the multiplicity and originality of the data models specific to each EdTech. To respond to this problem, we designed a synthetic and compact ontology model, based on three main classes, experiences, skills and individual choices (see figure below).
 
-![](Skills-Interoperability-Specs%20v1.3-Image%234.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image4.png)
 
 To adapt to the wealth of EdTEch data, each of these classes is equipped with an original set of properties allowing it to represent all the diversity of the models encountered. For example, training is modeled in our ontology as an "experience" object whose property is to be an "educational" type experience. This shift in complexity into the properties of the objects rather than into the objects themselves results in a hierarchical, progressive structure, which allows rapid handling by a novice user.
 
 These three objects combine to form broader concepts such as the concept of Path, Profile or Orientation (see figure below). A series of experiences forms a journey. The skills resulting from these experiences as well as the individual choices which determined them form a Profile. Finally, the experiences offered based on the match between the profile, the skills expected by the job market and the user's individual criteria (for example a geographical area) constitute our Orientation model.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%235.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image5.png)
 
 Finally, to allow complete interoperability of data from the different EdTechs, it was necessary to take into account their own frameworks. Indeed, their framework, particularly of skills, constitutes a differentiating and original element of each EdTech. To preserve it while guaranteeing data interoperability, our ontology has the capacity to represent alignments between frameworks. Thus, each EdTech has the possibility of declaring an alignment between its own framework and one or more authority frameworks, such as ROME or ESCO.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%236.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image6.png)
 
 This ontology will, as part of the Ariane project, evolve to take into account the challenges of this project through Workshops which will be conducted with the various interested stakeholders in the project (see below).
 
@@ -132,7 +132,7 @@ To do this, we will develop an HMI allowing each EdTech to match the fields of t
 
 The workshops, planned as part of the project, will also make it possible to iteratively test and improve the ergonomics of this HMI.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%237.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image7.png)
 
 _Drafted example of HMI_
 
@@ -158,7 +158,7 @@ The features will be as follows:
 
 We will also develop an HMI (see example below) for this module. The workshops will also be used to iteratively test and improve the ergonomics of this HMI.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%238.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image8.png)
 
 _Drafted example of HMI_
 
@@ -204,7 +204,7 @@ This API allows to:
 - Retrieve data from the ROME framework,
 - Retrieve data from the ESCO framework.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%239.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image9.png)
 
 This API also allows you to retrieve training in the form of queries.
 
@@ -214,7 +214,7 @@ So it is possible to:
 - Have the same information under the ROME framework,
 - Have the same information under the ESCO framework.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%2310.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image10.png)
 
 ## ​2.3.​ Ergonomic workshops
 
@@ -232,7 +232,7 @@ We planned to carry out 3 workshops as follows:
 
 The main components of the "Skills repository interoperability" software are summarized as follows.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%2311.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image11.png)
 
 **Front end - JS - REACT:**
 
@@ -274,7 +274,7 @@ This is the cloud computing platform where the entire application is hosted. Clo
 
 The following diagram shows our production line.
 
-![](Skills-Interoperability-Specs%20v1.3-Image%2312.png)
+![](./skills-interoperability-specifications/Skills-Interoperability-Specs%20v1.3-Image12.png)
 
 As part of our usual management and development practices, we use the Gitlab tool out of activism for open-source and the quality of the proposed solution.
 
