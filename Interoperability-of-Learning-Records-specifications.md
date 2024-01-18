@@ -21,7 +21,7 @@ The first phase converts a Learning Record from various input formats, into a si
 
 Here is an architecture diagram illustrating the approach of the LRC to parse an input Learning Record in various standard, custom or unknown formats into an output Learning Record according to DASES xAPI profile.
 
-![LRC_Phase1.png](./docs/LRC_Global.png)
+![LRC_Phase1.png](https://github.com/Prometheus-X-association/learning-records-converter/raw/main/docs/LRC_Global.png)
 
 
 ### Phase 1: Learning Records to xAPI
@@ -59,11 +59,11 @@ The first phase of the LRC is built with community collaboration in mind. It all
 
 Here is a detailed architecture diagram illustrating the first phase of the LRC, to parse an input Learning Record in various standard, custom or unknown formats into an output Learning Record according to the xAPI standard.
 
-![LRC_Phase1.png](./docs/LRC_Phase1.png)
+![LRC_Phase1.png](https://github.com/Prometheus-X-association/learning-records-converter/raw/main/docs/LRC_Phase1.png)
 
 These two consecutive processes can be summarized by this flow chart.
 
-![LRC_Phase1_FlowChart.png](./docs/LRC_Phase1_FlowChart.png)
+![LRC_Phase1_FlowChart.png](https://github.com/Prometheus-X-association/learning-records-converter/raw/main/docs/LRC_Phase1_FlowChart.png)
 
 
 ### Phase 2: xAPI to DASES
@@ -73,7 +73,7 @@ The processing approach for this second phase is to break down each xAPI learnin
 
 Here is a detailed architecture diagram illustrating the second phase of the LRC, to parse an input Learning Record in `xAPI` standard into an output Learning Record according to `DASES xAPI profiles`.
 
-![LRC_Phase2.png](./docs/LRC_Phase2.png)
+![LRC_Phase2.png](https://github.com/Prometheus-X-association/learning-records-converter/blob/main/docs/LRC_Phase2.png)
 
 #### Actor identity component (AIC)Specifically
 
@@ -120,21 +120,6 @@ However, we have already in mind some potential improvement for the next version
 * **Result**: in xAPI statement, the result part captures the outcome of the action. For instance, in the statement "John scored 85% on a quiz," '85%' would be the result. The ability to process the result part of a learning record will be a significant improvement.
 * **Localization**: while the initial version will only support English language (EN), it will be very interesting to add the possibility to localize a data set of learning records in other languages, both in input and output.
 
-## Project status
-
-Please note this project is work in progress.
-
-* [x] State of the art of the latest evolutions of learning traces standards
-* [x] Quantitative inventory of the main software learning outcomes standards and tools used in the field of education and training in France and in Europe from the list identified in the working groups of the Data space Education & Skills (i.e. SCORM, xAPI, cmi5, IMS Caliper)
-* [ ] Definition of the architecture of the API endpoints in accordance with the technical recommendations of GAIA-X
-* [ ] Development of the endpoints necessary for parsing the various priority standards identified above
-* [ ] Integration of anonymization/pseudonymization features expression of data in JSON-LD format to ensure interoperability with other data spaces
-* [ ] API testing with model datasets provided by Prometheus volunteer partners
-* [ ] De-anonymization tests of learning traces (in connection with the task Anonymization and Pseudonymization)
-* [ ] Deployment of the service in a managed version in one of the partner cloud providers
-* [ ] Development of automated service deployment scripts for multi-cloud use (infrastructure as code e.g. Terraform) at partner cloud providers
-* [ ] Drafting of the public documentation, hosting and putting it online
-
 ## Roadmap
 
 Here are the key milestones of the project:
@@ -150,23 +135,6 @@ As a preparatory work for the development of the Learning Records Converter, Ino
 
 This study is available [here](https://github.com/Prometheus-X-association/learning-records-interoperability-2023)
 
-
-## Setup and installation
-
-> ToDo: this part will be completed when the first stable version of the code will be released.
-
-## Contribution guidelines
-
-We welcome and appreciate contributions from the community! There are two ways to contribute to this project:
-
-* If you have a question or if you have spotted an issue or a bug, please start a new issue in this repository.
-* If you have a suggestion to improve the code or fix an issue, please follow these guidelines: 
-  1. **Fork the Repository**: Fork the Learning Records Converter repository to your own GitHub account.
-  2. **Create a Branch**: Make a new branch for each feature or bug you are working on.
-  3. **Make your Changes**: Implement your feature or bug fix on your branch.
-  4. **Submit a Pull Request**: Once you've tested your changes, submit a pull request against the Learning Records Converter's `master` branch.
-
-Before submitting your pull request, please ensure that your code follows our coding and documentation standards. Don't forget to include tests for your changes!
 
 ## References
 
