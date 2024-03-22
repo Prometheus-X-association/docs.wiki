@@ -187,7 +187,7 @@ Following the connection via DiD, onchain verification of the ownership of autho
 
 * Signature Component via did:ethr: Incorporated into the catalog_app code, it particularly allows the signing of self-descriptions.
 
-. Component for Publishing Descriptions on IPFS
+* Component for Publishing Descriptions on IPFS
 
 Technologies & Languages Considered: Solidity / Javascript – Typescript
 
