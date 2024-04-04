@@ -44,7 +44,7 @@ Reminder of the expected Open Source components:
 
 ### Authentication Component via did:ethr
 
-* **Summary:** Allows authentication via DID and verification of credentials. Integrated with catalog_app, it enables the appropriate rights for catalog users.
+* **Summary:** Allows authentication via DID and verification of credentials. Incorporated into the catalog_app code, it enables users to sign-in.
 * **[Deliverable location and documentation](https://github.com/Prometheus-X-association/3videnz-siwed-react)**
 
 ### Signature Component via did:ethr
