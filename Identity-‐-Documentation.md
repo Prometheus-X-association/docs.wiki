@@ -28,7 +28,8 @@ Reminder of the expected Open Source components:
 
 ### Catalog_directory Contract
 
-* **Summary:** The `Catalog_directory Contract` is an EVM-compatible smart contract designed to manage a directory of catalogs accredited by the Prometheus-X association, allowing their official recognition within the ecosystem. An instance of the `Catalog_directory contract` is currently deployed [on the Avalanche-Fuji testnet](https://testnet.snowtrace.io/address/0x9A4821b0F5b6343AB27297cf96E8B4c6b8464136/contract/43113/code?chainId=43113)
+* **Summary:** The `Catalog_directory Contract` is an EVM-compatible smart contract designed to manage a directory of catalogs accredited by the Prometheus-X association, allowing their official recognition within the ecosystem.
+
 * **Location of deliverables:**
  	* [EVM-compatible Smart contract](https://github.com/Prometheus-X-association/Prometheus-X-catalogs-directory/tree/master/contracts) & [ABI](https://github.com/Prometheus-X-association/Prometheus-X-catalogs-directory/blob/master/artifacts/contracts/IPrometheusXCatalogsDirectory.sol/IPrometheusXCatalogsDirectory.json)
 	* [Documentation (including call methods)](https://github.com/Prometheus-X-association/Prometheus-X-catalogs-directory)
@@ -36,7 +37,8 @@ Reminder of the expected Open Source components:
 
 ### Catalog_administration contract
 
-* **Summary:** The `Catalog_administration contract` is an EVM-compatible smart contract designed to model, issue, and distribute credentials (identity, authorization credentials: for example, "ecosystem_owner" or "ecosystem_data_user"., etc) in the form of SBT (SoulBound Token, non-transferable NFTs). An instance of the `Catalog_administration contract` is allowing issuance of Identity Credentials has been deployed [on the Avalanche-Fuji testnet](https://testnet.snowtrace.io/token/0x370C1fbef3749d7FdA233f4383753EC416402dD5/contract/code?chainId=43113).
+* **Summary:** The `Catalog_administration contract` is an EVM-compatible smart contract designed to model, issue, and distribute credentials (identity, authorization credentials: for example, "ecosystem_owner" or "ecosystem_data_user"., etc) in the form of SBT (SoulBound Token, non-transferable NFTs).
+
 * **Location of deliverables:**
 	* [EVM-compatible smart contract](https://github.com/Prometheus-X-association/3videnz-RevealableConsensualSBT/tree/master/contracts/usecases) & [ABI](https://github.com/Prometheus-X-association/3videnz-RevealableConsensualSBT/blob/master/artifacts/contracts/usecases/EvidenzRevealableConsensualSBT.sol/EvidenzRevealableConsensualSBT.json)
 	* [Documentation (including call methods)](https://github.com/Prometheus-X-association/3videnz-RevealableConsensualSBT)
