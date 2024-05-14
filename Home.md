@@ -1,3 +1,5 @@
+**The latest documentation is available at <https://Prometheus-X-association.github.io/docs/>**
+
 # Project Overview
 The Prometheus-X project revolves around the concept of a human-centric data ecosystem, where individuals have full control over their data and their destiny. The goal is to provide tools that empower people and organizations, enabling them to securely share and utilize data in a trustworthy manner. Prometheus-X aims to establish an open and decentralized data sharing infrastructure at scale, serving as a digital commons for this purpose.
 
