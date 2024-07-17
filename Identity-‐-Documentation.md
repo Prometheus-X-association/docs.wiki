@@ -56,3 +56,43 @@ Reminder of the expected Open Source components:
 ### Component for Publishing Descriptions on IPFS
 * **Summary:** Incorporated into the catalog_app code, it particularly allows the recording of self-descriptions in a decentralized storage environment (IPFS).
 * **[Deliverable location and documentation](https://github.com/Prometheus-X-association/ipfs-descriptions-publisher/tree/main)**
+
+## Appendix: Production deployment steps
+
+### Production Deployment Steps
+
+1. **Deployment of the `3videnz-RevealableConsensualSBT` Catalog on Mainnet (Visions)**
+2. **Deployment of the `PrometheusXCatalogsDirectory` Contract on Mainnet (Prometheus)**
+   - (Optional) If the deployment address is not the contract owner, transfer ownership of the contract.
+   - (Optional) Add administrators to the `PrometheusXCatalogsDirectory` contract to manage the added catalogs.
+   - Add the Visions catalog `3videnz-RevealableConsensualSBT` to the `PrometheusXCatalogsDirectory`.
+3. **Configuration of `3videnz-siwed-react` in `siwed.config.js` of the Client Application (Visions)**
+   - Define the mainnet being used.
+   - (Optional) Configure mywallet in production.
+   - Configure the `PrometheusXCatalogsDirectory`.
+
+## Example `3videnz-siwed-react` Configuration
+```javascript
+export default defineConfig({
+    // ...
+    chains: [{
+        chainId: 43114,
+        name: 'Avalanche C-Chain',
+        currency: 'AVAX',
+        explorerUrl: 'https://snowtrace.io/',
+        rpcUrl: 'https://avalanche-c-chain-rpc.publicnode.com'
+    }],
+    customWallets: [{
+        id: 'mywallet.cloud',
+        name: 'mywallet.cloud',
+        webapp_link: 'https://app.mywallet.cloud/',
+        image_url: '/mywallet-icon-512.png'
+    }],
+    identityRegistries: [{
+        type: 'PrometheusXCatalogsDirectory',
+        chainId: '0xa86a', // Hexadecimal format of Avalanche C-Chain 43114
+        address: '0x...' // Address of the PrometheusXCatalogsDirectory (see Production Deployment Steps 1.)
+    }]
+    // ...
+});
+```
