@@ -71,7 +71,7 @@ Reminder of the expected Open Source components:
    - (Optional) Configure mywallet in production.
    - Configure the `PrometheusXCatalogsDirectory`.
 
-## Example `3videnz-siwed-react` Configuration
+### Example `3videnz-siwed-react` Configuration
 ```javascript
 export default defineConfig({
     // ...
