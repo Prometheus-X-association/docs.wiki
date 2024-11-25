@@ -96,3 +96,63 @@ export default defineConfig({
     // ...
 });
 ```
+
+## Appendix: Production Environment
+
+### Introduction
+
+A production environment has been deployed by the 3videnZ team and made available to Prometheus-X. As part of this deployment:
+- The `3videnz-RevealableConsensualSBT` catalog has been deployed and made available to Visions in a production environment;
+- The `PrometheusXCatalogsDirectory` contract has been deployed and made available to Prometheus-X in a production environment;
+- A configuration of `3videnz-siwed-react` in `siwed.config.js` for the Client Application has been provided to Visions for integration into their tools.
+
+This documentation details the key elements, configurations, and nuances of this production deployment.
+
+### Deployment of the `3videnz-RevealableConsensualSBT` Catalog Contract
+
+The `3videnz-RevealableConsensualSBT` catalog has been deployed and made available to Visions in a production environment, specifically on the Gnosis blockchain mainnet.
+
+The address of the `3videnz-RevealableConsensualSBT` catalog deployed in production is `0x738E040fF8Bbf2a2E79573323B1Cdc0107f17EBd`. This address is used to locate the contract on the blockchain. The deployed code is directly accessible via a Gnosis-compatible blockchain explorer:  
+[https://gnosisscan.io/address/0x738E040fF8Bbf2a2E79573323B1Cdc0107f17EBd#code](https://gnosisscan.io/address/0x738E040fF8Bbf2a2E79573323B1Cdc0107f17EBd#code)
+
+The smart contract was deployed using the 3videnZ protocol's data encoding. As such, the management of this smart contract is performed using tools provided by 3videnZ, which are accessible through user-specific documentation. This documentation has been shared with the Visions team.
+
+### Deployment of the `PrometheusXCatalogsDirectory` Contract
+
+The `PrometheusXCatalogsDirectory` catalog has been deployed and made available to Prometheus-X in a production environment, specifically on the Gnosis blockchain mainnet.
+
+The address of the `PrometheusXCatalogsDirectory` contract deployed in production is `0x1C6e94a83858c01e83830B92066f00d5380Df19a`. The deployed code is directly accessible via a Gnosis-compatible blockchain explorer:  
+[https://gnosisscan.io/address/0x1c6e94a83858c01e83830b92066f00d5380df19a#code](https://gnosisscan.io/address/0x1c6e94a83858c01e83830b92066f00d5380df19a#code)
+
+At the request of the Prometheus-X association, the administration of this contract is currently being handled by the 3videnZ team. For any addition of catalogs to the production `PrometheusXCatalogsDirectory` contract, please send your request to the Prometheus-X association. It should be noted that the `3videnz-RevealableConsensualSBT` contract deployed for Visions in production has already been added to the production `PrometheusXCatalogsDirectory`.
+
+### Configuration of `3videnz-siwed-react` in Production
+
+Below is the configuration to be used in production for the `siwed.config.js` file of the Client Application when utilizing a `3videnz-RevealableConsensualSBT` catalog contract.
+
+The example configuration provided below is specific to the `3videnz-RevealableConsensualSBT` instance deployed for Visions and must be adapted for other deployments.
+
+```javascript
+export default defineConfig({
+  // ...
+  chains: [{
+    chainId: 100,
+    name: 'Gnosis',
+    currency: 'xDAI',
+    explorerUrl: 'https://gnosisscan.com/',
+    rpcUrl: 'https://rpc.gnosischain.com'
+  }],
+  customWallets: [{
+    id: 'mywallet.cloud',
+    name: 'mywallet.cloud',
+    webapp_link: 'https://app.mywallet.cloud/',
+    image_url: '/mywallet-icon-512.png'
+  }],
+  identityRegistries: [{
+    type: 'PrometheusXCatalogsDirectory',
+    chainId: '0x64', // hexadecimal format of Gnosis chain (100)
+    address: '0x1C6e94a83858c01e83830B92066f00d5380Df19a' // PrometheusXCatalogsDirectory address in production
+  }]
+  // ...
+})
+```
