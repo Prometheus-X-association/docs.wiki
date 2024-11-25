@@ -57,9 +57,9 @@ Reminder of the expected Open Source components:
 * **Summary:** Incorporated into the catalog_app code, it particularly allows the recording of self-descriptions in a decentralized storage environment (IPFS).
 * **[Deliverable location and documentation](https://github.com/Prometheus-X-association/ipfs-descriptions-publisher/tree/main)**
 
-## Appendix: Production deployment steps
+## Appendix: Production Deployment Procedure
 
-### Production Deployment Steps
+### Steps for Deploying to Production
 
 1. **Deployment of the `3videnz-RevealableConsensualSBT` Catalog on Mainnet (Visions)**
 2. **Deployment of the `PrometheusXCatalogsDirectory` Contract on Mainnet (Prometheus)**
@@ -71,7 +71,7 @@ Reminder of the expected Open Source components:
    - (Optional) Configure mywallet in production.
    - Configure the `PrometheusXCatalogsDirectory`.
 
-### Example `3videnz-siwed-react` Configuration
+### Example Configuration of 3videnz-siwed-react for Production Deployment
 ```javascript
 export default defineConfig({
     // ...
